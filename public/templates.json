@@ -1,0 +1,228 @@
+[
+  {
+    "id": "padel-1",
+    "name": "Rally House",
+    "label": "Rally House",
+    "description": "A concept padel club site with play formats, programs and a demo enquiry form. Deep green with warm serif accents.",
+    "category": "landing",
+    "theme": "padel",
+    "tags": [
+      "Dark",
+      "Serif accents",
+      "Enquiry form"
+    ],
+    "url": "https://padel1-doble.vercel.app",
+    "image": "shots/padel-1.webp"
+  },
+  {
+    "id": "padel-2",
+    "name": "Rally Point",
+    "label": "Rally Point",
+    "description": "A neighbourhood padel club concept built around play, learning and community. High-contrast navy and lime.",
+    "category": "landing",
+    "theme": "padel",
+    "tags": [
+      "Bold colour",
+      "Illustrated hero",
+      "Light & dark sections"
+    ],
+    "url": "https://padel2.aspireomedia.com",
+    "image": "shots/padel-2.webp"
+  },
+  {
+    "id": "padel-3",
+    "name": "Rally Field",
+    "label": "Rally Field",
+    "description": "An inclusive padel club concept: find your kind of game, meet the community, explore coaching.",
+    "category": "landing",
+    "theme": "padel",
+    "tags": [
+      "Dark",
+      "Serif accents",
+      "Community"
+    ],
+    "url": "https://padel3-volea.vercel.app",
+    "image": "shots/padel-3.webp"
+  },
+  {
+    "id": "luxurycars-1",
+    "name": "Atelier Motor",
+    "label": "Luxury Cars 1",
+    "description": "A luxury pre-owned dealership concept with sample vehicles and a guided buying journey.",
+    "category": "business",
+    "theme": "automotive",
+    "tags": [
+      "Split hero",
+      "Vehicle collection",
+      "Enquiry demo"
+    ],
+    "url": "https://luxurycars1.vercel.app",
+    "image": "shots/luxurycars-1.webp"
+  },
+  {
+    "id": "luxurycars-2",
+    "name": "Forma Auto",
+    "label": "Luxury Cars 2",
+    "description": "A light, editorial automotive gallery with illustrative vehicle studies and an interactive collection.",
+    "category": "business",
+    "theme": "automotive",
+    "tags": [
+      "Light",
+      "Editorial",
+      "Gallery"
+    ],
+    "url": "https://luxurycars2.vercel.app",
+    "image": "shots/luxurycars-2.webp"
+  },
+  {
+    "id": "luxurycars-3",
+    "name": "Northline GT",
+    "label": "Luxury Cars 3",
+    "description": "An interactive dealership concept with a full-bleed photographic hero and a demo enquiry flow.",
+    "category": "business",
+    "theme": "automotive",
+    "tags": [
+      "Dark",
+      "Full-bleed hero",
+      "Enquiry demo"
+    ],
+    "url": "https://luxurycars3.vercel.app",
+    "image": "shots/luxurycars-3.webp"
+  },
+  {
+    "id": "luxurycars-3a",
+    "name": "Northline GT Motion",
+    "label": "Luxury Cars 3A",
+    "description": "The cinematic version of Northline GT, with a real 3D car you can turn and inspect in the hero.",
+    "category": "business",
+    "theme": "automotive",
+    "tags": [
+      "Dark",
+      "3D hero",
+      "Interactive"
+    ],
+    "url": "https://luxurycars3a.vercel.app",
+    "image": "shots/luxurycars-3a.webp"
+  },
+  {
+    "id": "luxurycars-4",
+    "name": "Circa Motor",
+    "label": "Luxury Cars 4",
+    "description": "A considered pre-owned collection concept with a calm, dark editorial look and an enquiry flow.",
+    "category": "business",
+    "theme": "automotive",
+    "tags": [
+      "Dark",
+      "Editorial",
+      "Vehicle collection"
+    ],
+    "url": "https://luxurycars4.vercel.app",
+    "image": "shots/luxurycars-4.webp"
+  },
+  {
+    "id": "infinity",
+    "name": "Infinity",
+    "label": "Furniture Preview",
+    "description": "A furniture catalogue preview with demo products, shop filters and a cart. Checkout is not active.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Catalogue",
+      "Shop filters",
+      "Cart"
+    ],
+    "url": "https://infinitypreview.vercel.app",
+    "image": "shots/infinity.webp"
+  },
+  {
+    "id": "furniture-1",
+    "name": "Aspire",
+    "label": "Furniture 1",
+    "description": "A premium Indonesian furniture store: shop by room, product pages, wishlist and cart.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Shop by room",
+      "Wishlist",
+      "Cart"
+    ],
+    "url": "https://furniture1.aspireomedia.com",
+    "image": "shots/furniture-1.webp"
+  },
+  {
+    "id": "furniture-2",
+    "name": "Aspire",
+    "label": "Furniture 2",
+    "description": "A bolder take on the Aspire store, with a full-width lifestyle hero and a promo bar.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Lifestyle hero",
+      "Promo bar",
+      "Cart"
+    ],
+    "url": "https://furniture2.aspireomedia.com",
+    "image": "shots/furniture-2.webp"
+  },
+  {
+    "id": "furniture-3",
+    "name": "Better Space",
+    "label": "Furniture 3",
+    "description": "A curated furniture and décor store with a full-screen slideshow hero and a live chat button.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Slideshow hero",
+      "Live chat",
+      "Wishlist"
+    ],
+    "url": "https://furniture3.aspireomedia.com",
+    "image": "shots/furniture-3.webp",
+    "settleMs": 14000
+  },
+  {
+    "id": "furniture-4",
+    "name": "Better Space",
+    "label": "Furniture 4",
+    "description": "A marketplace-style furniture store with search, room categories and weekly picks.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Marketplace",
+      "Search",
+      "Bahasa Indonesia"
+    ],
+    "url": "https://furniture4.aspireomedia.com",
+    "image": "shots/furniture-4.webp"
+  },
+  {
+    "id": "furniture-5",
+    "name": "Casen Living",
+    "label": "Furniture 5",
+    "description": "A department-style furniture store with a category sidebar, promo blocks and order tracking.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Marketplace",
+      "Category sidebar",
+      "Bahasa Indonesia"
+    ],
+    "url": "https://furniture5.aspireomedia.com",
+    "image": "shots/furniture-5.webp"
+  },
+  {
+    "id": "furniture-6",
+    "name": "Better Space",
+    "label": "Furniture 6",
+    "description": "An Indonesian-language furniture storefront with search, categories and a best-seller grid.",
+    "category": "ecommerce",
+    "theme": "furniture",
+    "tags": [
+      "Marketplace",
+      "Search",
+      "Bahasa Indonesia"
+    ],
+    "url": "https://furniture6.aspireomedia.com",
+    "image": "shots/furniture-6.webp"
+  }
+]
