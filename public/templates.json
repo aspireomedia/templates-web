@@ -168,7 +168,7 @@
     "id": "furniture-3",
     "name": "Better Space",
     "label": "Furniture 3",
-    "description": "A curated furniture and décor store with a full-screen slideshow hero and a live chat button.",
+    "description": "A curated furniture and d\u00e9cor store with a full-screen slideshow hero and a live chat button.",
     "category": "ecommerce",
     "theme": "furniture",
     "tags": [
@@ -224,5 +224,455 @@
     ],
     "url": "https://furniture6.aspireomedia.com",
     "image": "shots/furniture-6.webp"
+  },
+  {
+    "id": "dental1",
+    "name": "Aspireo Dental",
+    "label": "Dental 1",
+    "description": "A calm clinical dental practice concept with plain-language treatment pages and a real patient story.",
+    "category": "business",
+    "theme": "dental",
+    "tags": [
+      "Light blue",
+      "Editorial",
+      "Patient story"
+    ],
+    "url": "https://dental1.aspireomedia.com",
+    "image": "shots/dental1.webp"
+  },
+  {
+    "id": "dental2",
+    "name": "Aspireo Dental Group",
+    "label": "Dental 2",
+    "description": "A multi-location dental group concept with a clinic finder, treatment tabs and named specialists.",
+    "category": "business",
+    "theme": "dental",
+    "tags": [
+      "Teal",
+      "Clinic finder",
+      "Treatment tabs"
+    ],
+    "url": "https://dental2.aspireomedia.com",
+    "image": "shots/dental2.webp"
+  },
+  {
+    "id": "dental3",
+    "name": "Aspireo Smiles",
+    "label": "Dental 3",
+    "description": "A bright family dental concept with kid-friendly check-ups, braces options and a before/after slider.",
+    "category": "business",
+    "theme": "dental",
+    "tags": [
+      "Playful",
+      "Before/after slider",
+      "Family"
+    ],
+    "url": "https://dental3.aspireomedia.com",
+    "image": "shots/dental3.webp"
+  },
+  {
+    "id": "contractor1",
+    "name": "Aspireo Build",
+    "label": "Contractor 1",
+    "description": "A bold civil works contractor concept with heavy-duty project galleries and a quote request flow.",
+    "category": "business",
+    "theme": "contractor",
+    "tags": [
+      "Bold yellow",
+      "Civil works",
+      "Quote form"
+    ],
+    "url": "https://contractor1.aspireomedia.com",
+    "image": "shots/contractor1.webp"
+  },
+  {
+    "id": "contractor2",
+    "name": "Aspireo Steelworks",
+    "label": "Contractor 2",
+    "description": "A dark industrial steelworks concept with big project stats and a confident, orange-accented look.",
+    "category": "business",
+    "theme": "contractor",
+    "tags": [
+      "Dark steel",
+      "Big stats",
+      "Orange accent"
+    ],
+    "url": "https://contractor2.aspireomedia.com",
+    "image": "shots/contractor2.webp"
+  },
+  {
+    "id": "contractor3",
+    "name": "Aspireo Home Renovation",
+    "label": "Contractor 3",
+    "description": "A fixed-price home renovation concept with per-square-metre packages, a before/after slider and a free site visit.",
+    "category": "business",
+    "theme": "contractor",
+    "tags": [
+      "Friendly light",
+      "Fixed packages",
+      "Free quote"
+    ],
+    "url": "https://contractor3.aspireomedia.com",
+    "image": "shots/contractor3.webp"
+  },
+  {
+    "id": "resto1",
+    "name": "Aspireo Resto",
+    "label": "Restaurant 1",
+    "description": "A dark, moody modern Indonesian restaurant concept with a charcoal kitchen story and table reservations.",
+    "category": "business",
+    "theme": "restaurant",
+    "tags": [
+      "Dark & moody",
+      "Tasting menu",
+      "Reservations"
+    ],
+    "url": "https://resto1.aspireomedia.com",
+    "image": "shots/resto1.webp"
+  },
+  {
+    "id": "resto2",
+    "name": "Aspireo Kopi",
+    "label": "Restaurant 2",
+    "description": "A light, minimal neighbourhood cafe concept with a daily coffee and bakery menu plus opening hours.",
+    "category": "business",
+    "theme": "restaurant",
+    "tags": [
+      "Light minimal",
+      "Menu",
+      "Hours"
+    ],
+    "url": "https://resto2.aspireomedia.com",
+    "image": "shots/resto2.webp"
+  },
+  {
+    "id": "resto3",
+    "name": "Aspireo Bakery",
+    "label": "Restaurant 3",
+    "description": "A warm e-commerce bakery concept built for pre-ordering fresh bread and pastries by the day.",
+    "category": "ecommerce",
+    "theme": "restaurant",
+    "tags": [
+      "Warm",
+      "Pre-order",
+      "Cart"
+    ],
+    "url": "https://resto3.aspireomedia.com",
+    "image": "shots/resto3.webp"
+  },
+  {
+    "id": "saas1",
+    "name": "Aspireo Insight",
+    "label": "SaaS 1",
+    "description": "A dark finance SaaS concept with a cash-flow dashboard, 13-week forecasting and tiered pricing.",
+    "category": "landing",
+    "theme": "saas",
+    "tags": [
+      "Dark dashboard",
+      "Forecasting",
+      "Pricing tiers"
+    ],
+    "url": "https://saas1.aspireomedia.com",
+    "image": "shots/saas1.webp"
+  },
+  {
+    "id": "saas2",
+    "name": "Aspireo Wallet",
+    "label": "SaaS 2",
+    "description": "A bright mobile money app concept with phone mockups, auto-savings and cross-border transfers.",
+    "category": "landing",
+    "theme": "saas",
+    "tags": [
+      "Bright",
+      "Phone mockups",
+      "Mobile app"
+    ],
+    "url": "https://saas2.aspireomedia.com",
+    "image": "shots/saas2.webp"
+  },
+  {
+    "id": "saas3",
+    "name": "Aspireo Pay",
+    "label": "SaaS 3",
+    "description": "A light B2B payments SaaS concept with QRIS and card acceptance, a fee calculator and sales contact.",
+    "category": "landing",
+    "theme": "saas",
+    "tags": [
+      "Light",
+      "Pricing tiers",
+      "Contact sales"
+    ],
+    "url": "https://saas3.aspireomedia.com",
+    "image": "shots/saas3.webp"
+  },
+  {
+    "id": "fashion1",
+    "name": "Aspireo Wardrobe",
+    "label": "Fashion 1",
+    "description": "A light editorial fashion lookbook concept with a small curated range and a demo shopping cart.",
+    "category": "ecommerce",
+    "theme": "fashion",
+    "tags": [
+      "Editorial",
+      "Lookbook",
+      "Demo cart"
+    ],
+    "url": "https://fashion1.aspireomedia.com",
+    "image": "shots/fashion1.webp"
+  },
+  {
+    "id": "fashion2",
+    "name": "Aspireo Jewel",
+    "label": "Fashion 2",
+    "description": "A dark, gold-accented jewelry e-commerce concept built around a small luxury collection.",
+    "category": "ecommerce",
+    "theme": "fashion",
+    "tags": [
+      "Dark & gold",
+      "Luxury",
+      "Collection"
+    ],
+    "url": "https://fashion2.aspireomedia.com",
+    "image": "shots/fashion2.webp"
+  },
+  {
+    "id": "fashion3",
+    "name": "Aspireo Street",
+    "label": "Fashion 3",
+    "description": "A loud streetwear and sneaker e-commerce concept with big type and drop-style product grids.",
+    "category": "ecommerce",
+    "theme": "fashion",
+    "tags": [
+      "Bold type",
+      "Streetwear",
+      "Drops"
+    ],
+    "url": "https://fashion3.aspireomedia.com",
+    "image": "shots/fashion3.webp"
+  },
+  {
+    "id": "wedding1",
+    "name": "Aspireo Vows",
+    "label": "Wedding 1",
+    "description": "A soft, romantic wedding planning concept with serif type and a gentle package overview.",
+    "category": "business",
+    "theme": "wedding",
+    "tags": [
+      "Soft romantic",
+      "Serif",
+      "Packages"
+    ],
+    "url": "https://wedding1.aspireomedia.com",
+    "image": "shots/wedding1.webp"
+  },
+  {
+    "id": "wedding2",
+    "name": "Aspireo Bloom",
+    "label": "Wedding 2",
+    "description": "A luxe editorial wedding venue and planner concept in dark tones with gold accents.",
+    "category": "business",
+    "theme": "wedding",
+    "tags": [
+      "Dark & gold",
+      "Luxe editorial",
+      "Venue"
+    ],
+    "url": "https://wedding2.aspireomedia.com",
+    "image": "shots/wedding2.webp"
+  },
+  {
+    "id": "wedding3",
+    "name": "Aspireo Evermore",
+    "label": "Wedding 3",
+    "description": "A modern, bright wedding packages concept with a clean layout and an RSVP-style enquiry flow.",
+    "category": "business",
+    "theme": "wedding",
+    "tags": [
+      "Bright modern",
+      "Packages",
+      "RSVP form"
+    ],
+    "url": "https://wedding3.aspireomedia.com",
+    "image": "shots/wedding3.webp"
+  },
+  {
+    "id": "conference1",
+    "name": "Aspireo Summit",
+    "label": "Conference 1",
+    "description": "A bold gradient conference concept with a speaker lineup and a ticket tier selection.",
+    "category": "landing",
+    "theme": "conference",
+    "tags": [
+      "Bold gradient",
+      "Speakers",
+      "Tickets"
+    ],
+    "url": "https://conference1.aspireomedia.com",
+    "image": "shots/conference1.webp"
+  },
+  {
+    "id": "conference2",
+    "name": "Aspireo Connect",
+    "label": "Conference 2",
+    "description": "A clean one-page event concept with a single scrolling schedule timeline and a register form.",
+    "category": "landing",
+    "theme": "conference",
+    "tags": [
+      "Clean",
+      "Schedule timeline",
+      "Register form"
+    ],
+    "url": "https://conference2.aspireomedia.com",
+    "image": "shots/conference2.webp"
+  },
+  {
+    "id": "conference3",
+    "name": "Aspireo Forum",
+    "label": "Conference 3",
+    "description": "A corporate, light multi-day conference concept with tabbed agenda days and sponsor logos.",
+    "category": "landing",
+    "theme": "conference",
+    "tags": [
+      "Corporate light",
+      "Agenda tabs",
+      "Sponsors"
+    ],
+    "url": "https://conference3.aspireomedia.com",
+    "image": "shots/conference3.webp"
+  },
+  {
+    "id": "freight1",
+    "name": "Aspireo Haul",
+    "label": "Freight 1",
+    "description": "A light blue freight concept with shipment tracking, route coverage and a quote request.",
+    "category": "business",
+    "theme": "freight",
+    "tags": [
+      "Light blue",
+      "Tracking",
+      "Routes"
+    ],
+    "url": "https://freight1.aspireomedia.com",
+    "image": "shots/freight1.webp"
+  },
+  {
+    "id": "freight2",
+    "name": "Aspireo Cargo",
+    "label": "Freight 2",
+    "description": "A dark fleet and logistics services concept with a services breakdown and capacity stats.",
+    "category": "business",
+    "theme": "freight",
+    "tags": [
+      "Dark",
+      "Fleet",
+      "Logistics services"
+    ],
+    "url": "https://freight2.aspireomedia.com",
+    "image": "shots/freight2.webp"
+  },
+  {
+    "id": "freight3",
+    "name": "Aspireo Port",
+    "label": "Freight 3",
+    "description": "An orange-accented warehouse and port logistics concept with industries served and capacity figures.",
+    "category": "business",
+    "theme": "freight",
+    "tags": [
+      "Orange accent",
+      "Warehouse",
+      "Industries served"
+    ],
+    "url": "https://freight3.aspireomedia.com",
+    "image": "shots/freight3.webp"
+  },
+  {
+    "id": "ngo1",
+    "name": "Aspireo Hope",
+    "label": "NGO 1",
+    "description": "An editorial non-profit concept built around real people's stories and program outcomes.",
+    "category": "business",
+    "theme": "ngo",
+    "tags": [
+      "Editorial",
+      "Real stories",
+      "Programs"
+    ],
+    "url": "https://ngo1.aspireomedia.com",
+    "image": "shots/ngo1.webp"
+  },
+  {
+    "id": "ngo2",
+    "name": "Aspireo Together",
+    "label": "NGO 2",
+    "description": "A donation-campaign non-profit concept with live progress bars and a clear giving flow.",
+    "category": "business",
+    "theme": "ngo",
+    "tags": [
+      "Donation campaign",
+      "Progress bars",
+      "Giving form"
+    ],
+    "url": "https://ngo2.aspireomedia.com",
+    "image": "shots/ngo2.webp"
+  },
+  {
+    "id": "ngo3",
+    "name": "Aspireo Give",
+    "label": "NGO 3",
+    "description": "A bold, bright non-profit concept spotlighting volunteers, events and ways to get involved.",
+    "category": "business",
+    "theme": "ngo",
+    "tags": [
+      "Bold & bright",
+      "Volunteers",
+      "Events"
+    ],
+    "url": "https://ngo3.aspireomedia.com",
+    "image": "shots/ngo3.webp"
+  },
+  {
+    "id": "pet1",
+    "name": "Aspireo Paws",
+    "label": "Pet Care 1",
+    "description": "A warm editorial vet clinic concept with service pages and an online appointment request.",
+    "category": "business",
+    "theme": "pet care",
+    "tags": [
+      "Warm editorial",
+      "Vet clinic",
+      "Appointments"
+    ],
+    "url": "https://pet1.aspireomedia.com",
+    "image": "shots/pet1.webp"
+  },
+  {
+    "id": "pet2",
+    "name": "Aspireo Vita",
+    "label": "Pet Care 2",
+    "description": "A friendly vet clinic and pet shop concept combining health services with a small retail range.",
+    "category": "business",
+    "theme": "pet care",
+    "tags": [
+      "Friendly",
+      "Vet + shop",
+      "Services"
+    ],
+    "url": "https://pet2.aspireomedia.com",
+    "image": "shots/pet2.webp"
+  },
+  {
+    "id": "pet3",
+    "name": "Aspireo Groom",
+    "label": "Pet Care 3",
+    "description": "A playful pet grooming salon and boarding hotel concept with service packages and booking.",
+    "category": "business",
+    "theme": "pet care",
+    "tags": [
+      "Playful",
+      "Grooming",
+      "Boarding"
+    ],
+    "url": "https://pet3.aspireomedia.com",
+    "image": "shots/pet3.webp"
   }
 ]
