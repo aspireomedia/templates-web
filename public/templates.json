@@ -674,5 +674,320 @@
     ],
     "url": "https://pet3.aspireomedia.com",
     "image": "shots/pet3.webp"
+  },
+  {
+    "id": "skin1",
+    "name": "Aspireo Skin",
+    "label": "Skincare 1",
+    "description": "A clean-formula skincare e-commerce concept that lists active ingredients in plain language on every label.",
+    "category": "ecommerce",
+    "theme": "skincare",
+    "tags": [
+      "Warm minimal",
+      "Ingredient transparency",
+      "Shop"
+    ],
+    "url": "https://skin1.aspireomedia.com",
+    "image": "shots/skin1.webp"
+  },
+  {
+    "id": "skin2",
+    "name": "Aspireo Skin Atelier",
+    "label": "Skincare 2",
+    "description": "A luxe editorial skincare atelier concept built around a seasonal collection and refillable packaging.",
+    "category": "ecommerce",
+    "theme": "skincare",
+    "tags": [
+      "Editorial",
+      "Luxe",
+      "Seasonal collection"
+    ],
+    "url": "https://skin2.aspireomedia.com",
+    "image": "shots/skin2.webp"
+  },
+  {
+    "id": "skin3",
+    "name": "Aspireo Calm",
+    "label": "Salon & Spa",
+    "description": "A warm salon and spa concept treating facials and massage as one practice, with a calm, gallery-style space tour.",
+    "category": "business",
+    "theme": "spa",
+    "tags": [
+      "Warm muted",
+      "Facials + massage",
+      "Space tour"
+    ],
+    "url": "https://skin3.aspireomedia.com",
+    "image": "shots/skin3.webp"
+  },
+  {
+    "id": "estate1",
+    "name": "Aspireo Estate",
+    "label": "Real Estate 1",
+    "description": "A property search concept for Jakarta listings, filterable by area, price and type, with agent-verified listings.",
+    "category": "business",
+    "theme": "real estate",
+    "tags": [
+      "Light",
+      "Listing search",
+      "Agent contact"
+    ],
+    "url": "https://estate1.aspireomedia.com",
+    "image": "shots/estate1.webp"
+  },
+  {
+    "id": "estate2",
+    "name": "Aspireo Estate Group",
+    "label": "Real Estate 2",
+    "description": "A dark property developer showcase concept with a track record of completed and in-progress developments.",
+    "category": "business",
+    "theme": "real estate",
+    "tags": [
+      "Dark & gold",
+      "Developer showcase",
+      "Track record"
+    ],
+    "url": "https://estate2.aspireomedia.com",
+    "image": "shots/estate2.webp"
+  },
+  {
+    "id": "estate3",
+    "name": "Aspireo Homes",
+    "label": "Real Estate 3",
+    "description": "A solo real estate agent's personal brand concept with a single-page layout, sales stats and recently sold homes.",
+    "category": "business",
+    "theme": "real estate",
+    "tags": [
+      "Personal brand",
+      "Single page",
+      "Sales stats"
+    ],
+    "url": "https://estate3.aspireomedia.com",
+    "image": "shots/estate3.webp"
+  },
+  {
+    "id": "interior1",
+    "name": "Aspireo Atelier",
+    "label": "Interior Design 1",
+    "description": "An editorial monochrome architecture and interior studio concept with a full-bleed photographic hero.",
+    "category": "business",
+    "theme": "interior design",
+    "tags": [
+      "Monochrome",
+      "Editorial",
+      "Full-bleed hero"
+    ],
+    "url": "https://interior1.aspireomedia.com",
+    "image": "shots/interior1.webp"
+  },
+  {
+    "id": "interior2",
+    "name": "Aspireo Material",
+    "label": "Interior Design 2",
+    "description": "A warm, earthy interior studio concept built around material palettes: clay, limewash, rattan and stone.",
+    "category": "business",
+    "theme": "interior design",
+    "tags": [
+      "Warm earthy",
+      "Material palettes",
+      "Projects"
+    ],
+    "url": "https://interior2.aspireomedia.com",
+    "image": "shots/interior2.webp"
+  },
+  {
+    "id": "interior3",
+    "name": "Aspireo Arch",
+    "label": "Interior Design 3",
+    "description": "A minimal one-page architectural design studio concept with clients, projects and awards as proof points.",
+    "category": "business",
+    "theme": "interior design",
+    "tags": [
+      "Minimal",
+      "One-page",
+      "Proof points"
+    ],
+    "url": "https://interior3.aspireomedia.com",
+    "image": "shots/interior3.webp"
+  },
+  {
+    "id": "law1",
+    "name": "Aspireo Counsel",
+    "label": "Law Firm 1",
+    "description": "A dark, serif-editorial corporate law firm concept positioned between full-service firms and solo practitioners.",
+    "category": "business",
+    "theme": "law",
+    "tags": [
+      "Dark serif",
+      "Corporate counsel",
+      "Track record"
+    ],
+    "url": "https://law1.aspireomedia.com",
+    "image": "shots/law1.webp"
+  },
+  {
+    "id": "law2",
+    "name": "Aspireo Legal",
+    "label": "Law Firm 2",
+    "description": "A modern corporate-blue legal consulting concept explaining compliance and contract work in plain terms.",
+    "category": "business",
+    "theme": "law",
+    "tags": [
+      "Corporate blue",
+      "Compliance",
+      "Case studies"
+    ],
+    "url": "https://law2.aspireomedia.com",
+    "image": "shots/law2.webp"
+  },
+  {
+    "id": "law3",
+    "name": "Aspireo Advocate",
+    "label": "Law Firm 3",
+    "description": "A light solo-attorney concept that leads with plain-language problems and a clear, low-pressure consultation CTA.",
+    "category": "business",
+    "theme": "law",
+    "tags": [
+      "Light",
+      "Solo attorney",
+      "Consultation CTA"
+    ],
+    "url": "https://law3.aspireomedia.com",
+    "image": "shots/law3.webp"
+  },
+  {
+    "id": "advisory1",
+    "name": "Aspireo Advisory",
+    "label": "Advisory 1",
+    "description": "A clean, blue corporate consulting concept combining corporate law, tax strategy and business structuring.",
+    "category": "business",
+    "theme": "advisory",
+    "tags": [
+      "Clean blue",
+      "Corporate consulting",
+      "Trust points"
+    ],
+    "url": "https://advisory1.aspireomedia.com",
+    "image": "shots/advisory1.webp"
+  },
+  {
+    "id": "advisory2",
+    "name": "Aspireo Tax Group",
+    "label": "Advisory 2",
+    "description": "A green accounting and tax consulting concept with licensing credentials and a free tax review offer.",
+    "category": "business",
+    "theme": "advisory",
+    "tags": [
+      "Green",
+      "Tax consulting",
+      "Trust badges"
+    ],
+    "url": "https://advisory2.aspireomedia.com",
+    "image": "shots/advisory2.webp"
+  },
+  {
+    "id": "advisory3",
+    "name": "Aspireo Coaching",
+    "label": "Advisory 3",
+    "description": "A warm, clay-toned solo executive coaching concept for founders and leaders who feel stuck despite doing things right.",
+    "category": "business",
+    "theme": "advisory",
+    "tags": [
+      "Warm clay",
+      "Executive coaching",
+      "Discovery call"
+    ],
+    "url": "https://advisory3.aspireomedia.com",
+    "image": "shots/advisory3.webp"
+  },
+  {
+    "id": "hotel1",
+    "name": "Aspireo Harbor",
+    "label": "Hospitality 1",
+    "description": "A warm, earthy boutique stay concept with rooms, offers and a direct booking widget over a hillside hero photo.",
+    "category": "business",
+    "theme": "hospitality",
+    "tags": [
+      "Warm earthy",
+      "Rooms & offers",
+      "Direct booking"
+    ],
+    "url": "https://hotel1.aspireomedia.com",
+    "image": "shots/hotel1.webp"
+  },
+  {
+    "id": "hotel2",
+    "name": "Aspireo Latitude",
+    "label": "Hospitality 2",
+    "description": "A dark luxury villa rental concept listing a short, curated set of villas, booked direct without an OTA markup.",
+    "category": "business",
+    "theme": "hospitality",
+    "tags": [
+      "Dark luxury",
+      "Villa rental",
+      "Direct booking"
+    ],
+    "url": "https://hotel2.aspireomedia.com",
+    "image": "shots/hotel2.webp"
+  },
+  {
+    "id": "hotel3",
+    "name": "Aspireo Serene",
+    "label": "Hospitality 3",
+    "description": "A bright, minimal homestay and resort concept showing rooms, breakfast and pricing up front, filterable by stay type.",
+    "category": "business",
+    "theme": "hospitality",
+    "tags": [
+      "Bright minimal",
+      "Room filters",
+      "Upfront pricing"
+    ],
+    "url": "https://hotel3.aspireomedia.com",
+    "image": "shots/hotel3.webp"
+  },
+  {
+    "id": "school1",
+    "name": "Aspireo International",
+    "label": "Education 1",
+    "description": "An IB-aligned international school concept with bilingual tracks, program pages and an admissions-focused layout.",
+    "category": "business",
+    "theme": "education",
+    "tags": [
+      "IB international",
+      "Bilingual tracks",
+      "Admissions"
+    ],
+    "url": "https://school1.aspireomedia.com",
+    "image": "shots/school1.webp"
+  },
+  {
+    "id": "school2",
+    "name": "Aspireo Speak",
+    "label": "Education 2",
+    "description": "A playful English-language school concept with cohort scheduling, teacher profiles and a free trial class booking.",
+    "category": "business",
+    "theme": "education",
+    "tags": [
+      "Playful",
+      "Language school",
+      "Trial class"
+    ],
+    "url": "https://school2.aspireomedia.com",
+    "image": "shots/school2.webp"
+  },
+  {
+    "id": "school3",
+    "name": "Aspireo Launch",
+    "label": "Education 3",
+    "description": "A dark, premium cohort-course concept for builders who want to ship and grow a real product in eight weeks.",
+    "category": "business",
+    "theme": "education",
+    "tags": [
+      "Dark premium",
+      "Cohort course",
+      "Apply flow"
+    ],
+    "url": "https://school3.aspireomedia.com",
+    "image": "shots/school3.webp"
   }
 ]
