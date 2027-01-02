@@ -168,7 +168,7 @@
     "id": "furniture-3",
     "name": "Better Space",
     "label": "Furniture 3",
-    "description": "A curated furniture and d\u00e9cor store with a full-screen slideshow hero and a live chat button.",
+    "description": "A curated furniture and décor store with a full-screen slideshow hero and a live chat button.",
     "category": "ecommerce",
     "theme": "furniture",
     "tags": [
@@ -989,5 +989,320 @@
     ],
     "url": "https://school3.aspireomedia.com",
     "image": "shots/school3.webp"
+  },
+  {
+    "id": "mahjong1",
+    "name": "Aspireo Tile House",
+    "label": "Mahjong 1",
+    "description": "A warm mahjong cafe concept with themed tables, session pricing and a live table booking flow.",
+    "category": "business",
+    "theme": "mahjong",
+    "tags": [
+      "Warm",
+      "Table booking",
+      "Cafe"
+    ],
+    "url": "https://mahjong1.aspireomedia.com",
+    "image": "shots/mahjong1.webp"
+  },
+  {
+    "id": "mahjong2",
+    "name": "Aspireo Riichi",
+    "label": "Mahjong 2",
+    "description": "A neon-lit mahjong bar concept showing live table availability in real time alongside drinks and snacks.",
+    "category": "business",
+    "theme": "mahjong",
+    "tags": [
+      "Neon dark",
+      "Live availability",
+      "Bar"
+    ],
+    "url": "https://mahjong2.aspireomedia.com",
+    "image": "shots/mahjong2.webp"
+  },
+  {
+    "id": "mahjong3",
+    "name": "Aspireo Sparrow",
+    "label": "Mahjong 3",
+    "description": "A mahjong lounge concept for party packages with a step-by-step booking wizard for groups and events.",
+    "category": "business",
+    "theme": "mahjong",
+    "tags": [
+      "Lounge",
+      "Party packages",
+      "Step booking"
+    ],
+    "url": "https://mahjong3.aspireomedia.com",
+    "image": "shots/mahjong3.webp"
+  },
+  {
+    "id": "petstore1",
+    "name": "Aspireo Petmart",
+    "label": "Pet Store 1",
+    "description": "A pet supplies marketplace concept with category filters, product search and a demo shopping cart.",
+    "category": "ecommerce",
+    "theme": "pet store",
+    "tags": [
+      "Marketplace",
+      "Filters",
+      "Cart"
+    ],
+    "url": "https://petstore1.aspireomedia.com",
+    "image": "shots/petstore1.webp"
+  },
+  {
+    "id": "petstore2",
+    "name": "Aspireo Kibble",
+    "label": "Pet Store 2",
+    "description": "A fresh-baked pet food subscription concept with a portion calculator tailored to pet weight and breed.",
+    "category": "ecommerce",
+    "theme": "pet store",
+    "tags": [
+      "Subscription",
+      "Portion calculator",
+      "Fresh food"
+    ],
+    "url": "https://petstore2.aspireomedia.com",
+    "image": "shots/petstore2.webp"
+  },
+  {
+    "id": "petstore3",
+    "name": "Aspireo Whisker",
+    "label": "Pet Store 3",
+    "description": "A playful pet accessories boutique concept with quick-view product cards and a wishlist.",
+    "category": "ecommerce",
+    "theme": "pet store",
+    "tags": [
+      "Playful",
+      "Quick view",
+      "Wishlist"
+    ],
+    "url": "https://petstore3.aspireomedia.com",
+    "image": "shots/petstore3.webp"
+  },
+  {
+    "id": "jastip1",
+    "name": "Aspireo Titip",
+    "label": "Jastip 1",
+    "description": "An open-PO jastip concept for Japan and Korea hauls with a live countdown board for order cutoffs.",
+    "category": "ecommerce",
+    "theme": "jastip",
+    "tags": [
+      "Open PO",
+      "Countdown board",
+      "Japan & Korea"
+    ],
+    "url": "https://jastip1.aspireomedia.com",
+    "image": "shots/jastip1.webp"
+  },
+  {
+    "id": "jastip2",
+    "name": "Aspireo Bawa",
+    "label": "Jastip 2",
+    "description": "A traveler jastip trip-board concept listing upcoming trips with a request form and parcel tracker.",
+    "category": "business",
+    "theme": "jastip",
+    "tags": [
+      "Trip board",
+      "Request form",
+      "Parcel tracker"
+    ],
+    "url": "https://jastip2.aspireomedia.com",
+    "image": "shots/jastip2.webp"
+  },
+  {
+    "id": "jastip3",
+    "name": "Aspireo Jastip Haul",
+    "label": "Jastip 3",
+    "description": "A Korea and Japan jastip haul gallery concept with a chat-style ordering flow styled like a messaging app.",
+    "category": "ecommerce",
+    "theme": "jastip",
+    "tags": [
+      "Haul gallery",
+      "Chat-style order",
+      "Korea & Japan"
+    ],
+    "url": "https://jastip3.aspireomedia.com",
+    "image": "shots/jastip3.webp"
+  },
+  {
+    "id": "electronics1",
+    "name": "Aspireo Volt",
+    "label": "Electronics 1",
+    "description": "A dark tech electronics store concept with a running flash-sale timer and a side-by-side spec comparison.",
+    "category": "ecommerce",
+    "theme": "electronics",
+    "tags": [
+      "Dark tech",
+      "Flash sale",
+      "Spec compare"
+    ],
+    "url": "https://electronics1.aspireomedia.com",
+    "image": "shots/electronics1.webp"
+  },
+  {
+    "id": "electronics2",
+    "name": "Aspireo Gadget",
+    "label": "Electronics 2",
+    "description": "An electronics marketplace concept with category filters and a slide-out cart drawer.",
+    "category": "ecommerce",
+    "theme": "electronics",
+    "tags": [
+      "Marketplace",
+      "Filters",
+      "Cart drawer"
+    ],
+    "url": "https://electronics2.aspireomedia.com",
+    "image": "shots/electronics2.webp"
+  },
+  {
+    "id": "electronics3",
+    "name": "Aspireo Sonic",
+    "label": "Electronics 3",
+    "description": "A single-product headphones landing page concept with a live colour switcher and pre-order flow.",
+    "category": "landing",
+    "theme": "electronics",
+    "tags": [
+      "Single product",
+      "Colour switcher",
+      "Pre-order"
+    ],
+    "url": "https://electronics3.aspireomedia.com",
+    "image": "shots/electronics3.webp"
+  },
+  {
+    "id": "skincare1",
+    "name": "Aspireo Glow",
+    "label": "Skincare 3",
+    "description": "A skincare store concept with an interactive skin quiz and a plain-language ingredient glossary.",
+    "category": "ecommerce",
+    "theme": "skincare",
+    "tags": [
+      "Skin quiz",
+      "Ingredient glossary",
+      "Shop"
+    ],
+    "url": "https://skincare1.aspireomedia.com",
+    "image": "shots/skincare1.webp"
+  },
+  {
+    "id": "skincare2",
+    "name": "Aspireo Dew",
+    "label": "Skincare 4",
+    "description": "A clinical skincare concept with an ingredient lab breakdown and a build-your-own routine tool.",
+    "category": "ecommerce",
+    "theme": "skincare",
+    "tags": [
+      "Clinical",
+      "Ingredient lab",
+      "Routine builder"
+    ],
+    "url": "https://skincare2.aspireomedia.com",
+    "image": "shots/skincare2.webp"
+  },
+  {
+    "id": "skincare3",
+    "name": "Aspireo Botanica",
+    "label": "Skincare 5",
+    "description": "A herbal skincare concept built around ritual kits and a subscription builder for recurring orders.",
+    "category": "ecommerce",
+    "theme": "skincare",
+    "tags": [
+      "Herbal",
+      "Ritual kits",
+      "Subscription builder"
+    ],
+    "url": "https://skincare3.aspireomedia.com",
+    "image": "shots/skincare3.webp"
+  },
+  {
+    "id": "makeup1",
+    "name": "Aspireo Muse",
+    "label": "Makeup 1",
+    "description": "A makeup store concept with a live shade finder that matches products to skin tone in real time.",
+    "category": "ecommerce",
+    "theme": "makeup",
+    "tags": [
+      "Shade finder",
+      "Live match",
+      "Shop"
+    ],
+    "url": "https://makeup1.aspireomedia.com",
+    "image": "shots/makeup1.webp"
+  },
+  {
+    "id": "makeup2",
+    "name": "Aspireo Pop",
+    "label": "Makeup 2",
+    "description": "A colourful makeup store concept with an interactive palette builder for mixing custom sets.",
+    "category": "ecommerce",
+    "theme": "makeup",
+    "tags": [
+      "Bold colour",
+      "Palette builder",
+      "Shop"
+    ],
+    "url": "https://makeup2.aspireomedia.com",
+    "image": "shots/makeup2.webp"
+  },
+  {
+    "id": "makeup3",
+    "name": "Aspireo Rouge",
+    "label": "Makeup 3",
+    "description": "A luxury makeup concept with shop-the-look product sets and a booking flow for masterclasses.",
+    "category": "ecommerce",
+    "theme": "makeup",
+    "tags": [
+      "Luxury",
+      "Shop the look",
+      "Masterclass"
+    ],
+    "url": "https://makeup3.aspireomedia.com",
+    "image": "shots/makeup3.webp"
+  },
+  {
+    "id": "generalstore1",
+    "name": "Aspireo Mart",
+    "label": "General Store 1",
+    "description": "An online marketplace concept with a running flash sale and a bank of voucher codes to apply at checkout.",
+    "category": "ecommerce",
+    "theme": "general store",
+    "tags": [
+      "Marketplace",
+      "Flash sale",
+      "Vouchers"
+    ],
+    "url": "https://generalstore1.aspireomedia.com",
+    "image": "shots/generalstore1.webp"
+  },
+  {
+    "id": "generalstore2",
+    "name": "Aspireo Goods",
+    "label": "General Store 2",
+    "description": "A minimal lifestyle store concept with quick-view product cards and a persistent wishlist.",
+    "category": "ecommerce",
+    "theme": "general store",
+    "tags": [
+      "Minimal",
+      "Quick view",
+      "Wishlist"
+    ],
+    "url": "https://generalstore2.aspireomedia.com",
+    "image": "shots/generalstore2.webp"
+  },
+  {
+    "id": "generalstore3",
+    "name": "Aspireo Bazaar",
+    "label": "General Store 3",
+    "description": "A night-market style general store concept with a gift finder quiz and a demo ASPIREO10 coupon code.",
+    "category": "ecommerce",
+    "theme": "general store",
+    "tags": [
+      "Night market",
+      "Gift finder",
+      "Demo coupon"
+    ],
+    "url": "https://generalstore3.aspireomedia.com",
+    "image": "shots/generalstore3.webp"
   }
 ]
