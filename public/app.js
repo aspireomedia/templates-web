@@ -4,10 +4,16 @@
     { id: "all", label: "All" },
     { id: "landing", label: "Landing page" },
     { id: "business", label: "Business website" },
+    { id: "retail", label: "Retail" },
     { id: "ecommerce", label: "E-commerce" },
   ];
   const THEMES = { padel: "Padel & sports", automotive: "Automotive", furniture: "Furniture & home" };
-  const CAT_LABEL = { landing: "Landing page", business: "Business website", ecommerce: "E-commerce" };
+  // Retail = showcase/catalog only, no cart/checkout UI. E-commerce = has cart/checkout/buy-now
+  // UI (demo-level, no real payment gateway required). No template is tagged "retail" yet —
+  // every current Fashion/Jewelry/Electronics/Furniture design already ships cart UI, so they
+  // stay under "ecommerce" per the 2027-01-02 split decision. This filter exists for the next
+  // showcase-only design that gets added.
+  const CAT_LABEL = { landing: "Landing page", business: "Business website", retail: "Retail", ecommerce: "E-commerce" };
 
   const WA_NUMBER = "628970865888";
   const WA_DEFAULT = "Hi, saya ada kebutuhan buat website";
