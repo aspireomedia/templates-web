@@ -647,23 +647,8 @@
   },
   {
     "id": "pet2",
-    "name": "Aspireo Vita",
-    "label": "Pet Care 2",
-    "description": "A friendly vet clinic and pet shop concept combining health services with a small retail range.",
-    "category": "business",
-    "theme": "pet care",
-    "tags": [
-      "Friendly",
-      "Vet + shop",
-      "Services"
-    ],
-    "url": "https://pet2.aspireomedia.com",
-    "image": "shots/pet2.webp"
-  },
-  {
-    "id": "pet3",
     "name": "Aspireo Groom",
-    "label": "Pet Care 3",
+    "label": "Pet Care 2",
     "description": "A playful pet grooming salon and boarding hotel concept with service packages and booking.",
     "category": "business",
     "theme": "pet care",
@@ -672,8 +657,8 @@
       "Grooming",
       "Boarding"
     ],
-    "url": "https://pet3.aspireomedia.com",
-    "image": "shots/pet3.webp"
+    "url": "https://pet2.aspireomedia.com",
+    "image": "shots/pet2.webp"
   },
   {
     "id": "skin1",
@@ -1037,23 +1022,8 @@
   },
   {
     "id": "petstore1",
-    "name": "Aspireo Petmart",
-    "label": "Pet Store 1",
-    "description": "A pet supplies marketplace concept with category filters, product search and a demo shopping cart.",
-    "category": "ecommerce",
-    "theme": "pet store",
-    "tags": [
-      "Marketplace",
-      "Filters",
-      "Cart"
-    ],
-    "url": "https://petstore1.aspireomedia.com",
-    "image": "shots/petstore1.webp"
-  },
-  {
-    "id": "petstore2",
     "name": "Aspireo Kibble",
-    "label": "Pet Store 2",
+    "label": "Pet Store 1",
     "description": "A fresh-baked pet food subscription concept with a portion calculator tailored to pet weight and breed.",
     "category": "ecommerce",
     "theme": "pet store",
@@ -1062,13 +1032,13 @@
       "Portion calculator",
       "Fresh food"
     ],
-    "url": "https://petstore2.aspireomedia.com",
-    "image": "shots/petstore2.webp"
+    "url": "https://petstore1.aspireomedia.com",
+    "image": "shots/petstore1.webp"
   },
   {
-    "id": "petstore3",
+    "id": "petstore2",
     "name": "Aspireo Whisker",
-    "label": "Pet Store 3",
+    "label": "Pet Store 2",
     "description": "A playful pet accessories boutique concept with quick-view product cards and a wishlist.",
     "category": "ecommerce",
     "theme": "pet store",
@@ -1077,8 +1047,8 @@
       "Quick view",
       "Wishlist"
     ],
-    "url": "https://petstore3.aspireomedia.com",
-    "image": "shots/petstore3.webp"
+    "url": "https://petstore2.aspireomedia.com",
+    "image": "shots/petstore2.webp"
   },
   {
     "id": "jastip1",
